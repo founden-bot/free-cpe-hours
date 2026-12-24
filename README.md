@@ -21,7 +21,7 @@ The rules were read at each issuer's own page on December 24, 2026, and every on
 | [CompTIA SecurityX (CASP+)](https://cyberjobs.cc/cybersecurity-certification-renewal/casp?utm_source=github&utm_medium=repo&utm_campaign=free-cpe-hours) | 75 in three years | All of them, at least half of each course | US$150 for the three years, only when you renew with CEUs. A newer version of the exam and a higher CompTIA certification have no fee on top. |
 | [CompTIA Network+](https://cyberjobs.cc/cybersecurity-certification-renewal/network-plus?utm_source=github&utm_medium=repo&utm_campaign=free-cpe-hours) | 30 in three years | All of them, at least half of each course | US$150 for the three years, only when you renew with CEUs. CompTIA's own renewal course, a newer version of the exam and a higher CompTIA certification have no fee on top. |
 
-**Two things ISACA holders miss**
+**Easy to miss at ISACA**
 
 - Hours from ISACA's own webinars and events land in your ISACA account, and count only after you apply them to your certification there.
 - The yearly fee: from your third ISACA certification on it is US$25 for members and US$50 for everybody else.
