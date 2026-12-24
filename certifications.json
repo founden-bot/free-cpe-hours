@@ -1,0 +1,493 @@
+{
+  "checked": "2026-12-24",
+  "certifications": [
+    {
+      "key": "cisa",
+      "name": "ISACA CISA",
+      "issuer": "ISACA",
+      "hours": 120,
+      "years": 3,
+      "least_each_year": 20,
+      "least_on_exam_content": 90,
+      "rule": {
+        "says": "At least 20 CPE hours every calendar year and 120 over three years.",
+        "quote": "Maintaining your CISA ® requires earning a minimum of 20 CPEs annually and a total of 120 CPEs over a 3-year period.",
+        "source": "ISACA, Maintain CISA Certification",
+        "address": "https://www.isaca.org/credentialing/cisa/maintain-cisa-certification"
+      },
+      "fee": {
+        "says": "US$45 a year for ISACA members, US$85 for everybody else, due with the hours by 31 December.",
+        "quote": "Pay the CISA annual maintenance fee: $45 for members, $85 for non-members",
+        "source": "ISACA, Maintain CISA Certification",
+        "address": "https://www.isaca.org/credentialing/cisa/maintain-cisa-certification"
+      }
+    },
+    {
+      "key": "cism",
+      "name": "ISACA CISM",
+      "issuer": "ISACA",
+      "hours": 120,
+      "years": 3,
+      "least_each_year": 20,
+      "least_on_exam_content": 90,
+      "rule": {
+        "says": "At least 20 CPE hours every calendar year and 120 over three years.",
+        "quote": "Maintaining your CISM ® requires earning a minimum of 20 CPEs annually and a total of 120 CPEs over a 3-year period.",
+        "source": "ISACA, Maintain CISM Certification",
+        "address": "https://www.isaca.org/credentialing/cism/maintain-cism-certification"
+      },
+      "fee": {
+        "says": "US$45 a year for ISACA members, US$85 for everybody else, due with the hours by 31 December.",
+        "quote": "Pay the CISM annual maintenance fee (US$45 for members, US$85 for non-members)",
+        "source": "ISACA, Maintain CISM Certification",
+        "address": "https://www.isaca.org/credentialing/cism/maintain-cism-certification"
+      }
+    },
+    {
+      "key": "crisc",
+      "name": "ISACA CRISC",
+      "issuer": "ISACA",
+      "hours": 120,
+      "years": 3,
+      "least_each_year": 20,
+      "least_on_exam_content": 90,
+      "rule": {
+        "says": "At least 20 CPE hours every calendar year and 120 over three years.",
+        "quote": "Maintaining your CRISC ® requires earning a minimum of 20 CPEs annually and a total of 120 CPEs over a 3-year period.",
+        "source": "ISACA, Maintain CRISC Certification",
+        "address": "https://www.isaca.org/credentialing/crisc/maintain-crisc-certification"
+      },
+      "fee": {
+        "says": "US$45 a year for ISACA members, US$85 for everybody else, due with the hours by 31 December.",
+        "quote": "Pay the CRISC annual maintenance fee (US$45 for members, US$85 for non-members)",
+        "source": "ISACA, Maintain CRISC Certification",
+        "address": "https://www.isaca.org/credentialing/crisc/maintain-crisc-certification"
+      }
+    },
+    {
+      "key": "cissp",
+      "name": "ISC2 CISSP",
+      "issuer": "ISC2",
+      "hours": 120,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": 90,
+      "rule": {
+        "says": "120 CPE credits in three years, at least 90 of them on the CISSP's own domains (Group A). There is no yearly minimum; ISC2 suggests 40 a year.",
+        "quote": "ISC2 has a suggested annual minimum to help balance maintaining your certification, however, there is no annual requirement unless you hold the associate status.",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "fee": {
+        "says": "US$135 a year, one fee for all your ISC2 certifications, due on the anniversary of your cycle.",
+        "quote": "are required to pay an AMF in the amount of U.S. $135 that is due on the member’s certification cycle start date and subsequent annual anniversaries",
+        "source": "ISC2, Member Policies",
+        "address": "https://www.isc2.org/policies-procedures/member-policies"
+      }
+    },
+    {
+      "key": "ccsp",
+      "name": "ISC2 CCSP",
+      "issuer": "ISC2",
+      "hours": 90,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": 60,
+      "rule": {
+        "says": "90 CPE credits in three years, at least 60 of them on the CCSP's own domains (Group A). There is no yearly minimum; ISC2 suggests 30 a year.",
+        "quote": "ISC2 has a suggested annual minimum to help balance maintaining your certification, however, there is no annual requirement unless you hold the associate status.",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "fee": {
+        "says": "US$135 a year, one fee for all your ISC2 certifications, due on the anniversary of your cycle.",
+        "quote": "are required to pay an AMF in the amount of U.S. $135 that is due on the member’s certification cycle start date and subsequent annual anniversaries",
+        "source": "ISC2, Member Policies",
+        "address": "https://www.isc2.org/policies-procedures/member-policies"
+      }
+    },
+    {
+      "key": "sscp",
+      "name": "ISC2 SSCP",
+      "issuer": "ISC2",
+      "hours": 60,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": 45,
+      "rule": {
+        "says": "60 CPE credits in three years, at least 45 of them on the SSCP's own domains (Group A). There is no yearly minimum; ISC2 suggests 20 a year.",
+        "quote": "ISC2 has a suggested annual minimum to help balance maintaining your certification, however, there is no annual requirement unless you hold the associate status.",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "fee": {
+        "says": "US$135 a year, one fee for all your ISC2 certifications, due on the anniversary of your cycle.",
+        "quote": "are required to pay an AMF in the amount of U.S. $135 that is due on the member’s certification cycle start date and subsequent annual anniversaries",
+        "source": "ISC2, Member Policies",
+        "address": "https://www.isc2.org/policies-procedures/member-policies"
+      }
+    },
+    {
+      "key": "cgrc",
+      "name": "ISC2 CGRC",
+      "issuer": "ISC2",
+      "hours": 60,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": 45,
+      "rule": {
+        "says": "60 CPE credits in three years, at least 45 of them on the CGRC's own domains (Group A). There is no yearly minimum; ISC2 suggests 20 a year.",
+        "quote": "ISC2 has a suggested annual minimum to help balance maintaining your certification, however, there is no annual requirement unless you hold the associate status.",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "fee": {
+        "says": "US$135 a year, one fee for all your ISC2 certifications, due on the anniversary of your cycle.",
+        "quote": "are required to pay an AMF in the amount of U.S. $135 that is due on the member’s certification cycle start date and subsequent annual anniversaries",
+        "source": "ISC2, Member Policies",
+        "address": "https://www.isc2.org/policies-procedures/member-policies"
+      }
+    },
+    {
+      "key": "security-plus",
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "hours": 50,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": null,
+      "rule": {
+        "says": "50 CEUs before it expires, three years after the day you earned it. Or one single step that renews it whole.",
+        "quote": "Your certification expires three years from the date you earn it and must be renewed before that expiration date.",
+        "source": "CompTIA, How to Renew",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/how-to-renew/"
+      },
+      "fee": {
+        "says": "US$150 for the three years, only when you renew with CEUs. CompTIA's own renewal course, a newer version of the exam and a higher CompTIA certification have no fee on top.",
+        "quote": "$150 total for the three-year renewal period: CompTIA Cloud+, CloudNetX, CySA+, DataSys+, DataX, Linux+, Network+, PenTest+, Security+, and SecurityX",
+        "source": "CompTIA Help, Fees to Renew My Certification",
+        "address": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification"
+      }
+    },
+    {
+      "key": "cysa",
+      "name": "CompTIA CySA+",
+      "issuer": "CompTIA",
+      "hours": 60,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": null,
+      "rule": {
+        "says": "60 CEUs before it expires, three years after the day you earned it. Or one single step that renews it whole.",
+        "quote": "Your certification expires three years from the date you earn it and must be renewed before that expiration date.",
+        "source": "CompTIA, How to Renew",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/how-to-renew/"
+      },
+      "fee": {
+        "says": "US$150 for the three years, only when you renew with CEUs. A newer version of the exam and a higher CompTIA certification have no fee on top.",
+        "quote": "$150 total for the three-year renewal period: CompTIA Cloud+, CloudNetX, CySA+, DataSys+, DataX, Linux+, Network+, PenTest+, Security+, and SecurityX",
+        "source": "CompTIA Help, Fees to Renew My Certification",
+        "address": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification"
+      }
+    },
+    {
+      "key": "pentest-plus",
+      "name": "CompTIA PenTest+",
+      "issuer": "CompTIA",
+      "hours": 60,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": null,
+      "rule": {
+        "says": "60 CEUs before it expires, three years after the day you earned it. Or one single step that renews it whole.",
+        "quote": "Your certification expires three years from the date you earn it and must be renewed before that expiration date.",
+        "source": "CompTIA, How to Renew",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/how-to-renew/"
+      },
+      "fee": {
+        "says": "US$150 for the three years, only when you renew with CEUs. A newer version of the exam and a higher CompTIA certification have no fee on top.",
+        "quote": "$150 total for the three-year renewal period: CompTIA Cloud+, CloudNetX, CySA+, DataSys+, DataX, Linux+, Network+, PenTest+, Security+, and SecurityX",
+        "source": "CompTIA Help, Fees to Renew My Certification",
+        "address": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification"
+      }
+    },
+    {
+      "key": "casp",
+      "name": "CompTIA SecurityX (CASP+)",
+      "issuer": "CompTIA",
+      "hours": 75,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": null,
+      "rule": {
+        "says": "75 CEUs before it expires, three years after the day you earned it. Or one single step that renews it whole.",
+        "quote": "Your certification expires three years from the date you earn it and must be renewed before that expiration date.",
+        "source": "CompTIA, How to Renew",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/how-to-renew/"
+      },
+      "fee": {
+        "says": "US$150 for the three years, only when you renew with CEUs. A newer version of the exam and a higher CompTIA certification have no fee on top.",
+        "quote": "$150 total for the three-year renewal period: CompTIA Cloud+, CloudNetX, CySA+, DataSys+, DataX, Linux+, Network+, PenTest+, Security+, and SecurityX",
+        "source": "CompTIA Help, Fees to Renew My Certification",
+        "address": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification"
+      }
+    },
+    {
+      "key": "network-plus",
+      "name": "CompTIA Network+",
+      "issuer": "CompTIA",
+      "hours": 30,
+      "years": 3,
+      "least_each_year": null,
+      "least_on_exam_content": null,
+      "rule": {
+        "says": "30 CEUs before it expires, three years after the day you earned it. Or one single step that renews it whole.",
+        "quote": "Your certification expires three years from the date you earn it and must be renewed before that expiration date.",
+        "source": "CompTIA, How to Renew",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/how-to-renew/"
+      },
+      "fee": {
+        "says": "US$150 for the three years, only when you renew with CEUs. CompTIA's own renewal course, a newer version of the exam and a higher CompTIA certification have no fee on top.",
+        "quote": "$150 total for the three-year renewal period: CompTIA Cloud+, CloudNetX, CySA+, DataSys+, DataX, Linux+, Network+, PenTest+, Security+, and SecurityX",
+        "source": "CompTIA Help, Fees to Renew My Certification",
+        "address": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification"
+      }
+    }
+  ],
+  "issuers": [
+    {
+      "name": "ISACA",
+      "unit": "CPE hours",
+      "one_unit": {
+        "says": "50 minutes of active participation is one CPE hour.",
+        "quote": "One CPE hour is earned for every 50 minutes of active participation",
+        "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+        "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+      },
+      "missed": {
+        "says": "ISACA revokes a certification whose hours or fee are missing. To hold it again you pass the exam and apply once more.",
+        "quote": "Individuals who have their certification revoked will be required to take and pass the exam again and submit another application for certification.",
+        "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+        "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+      },
+      "after_the_date": {
+        "says": "ISACA's policy gives no extra weeks after 31 December.",
+        "quote": "To retain certification, payment and reporting of CPE hours are due by December 31.",
+        "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+        "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+      },
+      "one_hour_for_several": {
+        "says": "The same hour can count for more than one ISACA certification when it fits the content of each.",
+        "quote": "The use of these hours for meeting the CPE requirements for multiple ISACA certifications is permissible",
+        "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+        "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+      },
+      "proof": {
+        "says": "From 2027 you hand in proof of every hour that did not come from ISACA when you report it.",
+        "quote": "Supporting documentation must be submitted for all non-ISACA sponsored CPE activities when reporting CPEs.",
+        "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+        "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+      }
+    },
+    {
+      "name": "ISC2",
+      "unit": "CPE credits",
+      "one_unit": {
+        "says": "An hour of learning is one CPE credit, counted to the quarter hour, and one activity gives at most 40.",
+        "quote": "Typically, you will earn one CPE credit per hour of time spent on an activity.",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "missed": {
+        "says": "ISC2 suspends the certification, and you may not say you hold it until the credits and the fee are in. After two years it ends.",
+        "quote": "Suspended status may be maintained for up to two consecutive years. After two years, suspended members and associates will be terminated.",
+        "source": "ISC2, Member Policies",
+        "address": "https://www.isc2.org/policies-procedures/member-policies"
+      },
+      "after_the_date": {
+        "says": "You have 90 days after the cycle ends to earn and submit what is missing.",
+        "quote": "You can both earn and submit CPE credits during these 90 days.",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "one_hour_for_several": {
+        "says": "A Group A credit counts for every ISC2 certification you hold whose domains it fits.",
+        "quote": "the Group A CPE credits you submit will automatically be counted toward all your active credentials with a relevant domain",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      },
+      "proof": {
+        "says": "Keep proof for a year after the cycle ends, in case ISC2 audits you.",
+        "quote": "keep proof of credits earned for at least 12 months beyond the expiration of your current certification cycle in the event of an audit",
+        "source": "ISC2, Certification Maintenance Handbook",
+        "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
+      }
+    },
+    {
+      "name": "CompTIA",
+      "unit": "CEUs",
+      "one_unit": {
+        "says": "An hour is one CEU for most activities.",
+        "quote": "1 hour = 1 CEU for most activities (work experience = 3 CEUs per year).",
+        "source": "CompTIA Help, Multiple Activity Renewal Options",
+        "address": "https://help.comptia.org/hc/en-us/articles/14383041353108-What-Are-the-Multiple-Activity-Renewal-Options"
+      },
+      "missed": {
+        "says": "An expired CompTIA certification cannot be renewed. You take the current exam again.",
+        "quote": "CompTIA certifications cannot be renewed once they have expired.",
+        "source": "CompTIA Help, My Certification Has Expired",
+        "address": "https://help.comptia.org/hc/en-us/articles/26674478378772-My-Certification-Has-Expired-How-Can-I-Renew-My-Certification"
+      },
+      "after_the_date": {
+        "says": "For 30 days after the date you can still submit CEUs earned before it and pay the fee. Nothing done after the date counts.",
+        "quote": "Please note that the grace period does not allow extra time to complete additional CE activities or earn more CEUs.",
+        "source": "CompTIA Help, Renewal Grace Period",
+        "address": "https://help.comptia.org/hc/en-us/articles/13922681550228-Does-CompTIA-Offer-a-Renewal-Grace-Period-if-My-Certification-Has-Expired"
+      },
+      "who_may_pay_the_fee": {
+        "says": "If you work for a component of the US Department of Defense, it may. CompTIA sells those components prepaid tokens for the fee: ask your manager or your component's contact whether you can have one.",
+        "quote": "DoD components can purchase bulk tokens from CompTIA to cover employees' annual CE fees. To find out if you're eligible for a token, check with your manager or component POC.",
+        "source": "CompTIA, Department of Defense CE Information",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/department-of-defense-dod-ce-information/"
+      },
+      "one_hour_for_several": {
+        "says": "Renewing your highest CompTIA certification renews the ones below it.",
+        "quote": "Once you renew your highest-level certification, your lower-level certifications will automatically be renewed.",
+        "source": "CompTIA Help, What Are My Renewal Options?",
+        "address": "https://help.comptia.org/hc/en-us/articles/13923424735892-What-Are-My-Renewal-Options"
+      },
+      "proof": {
+        "says": "A course counts when at least half of it is on your exam's objectives, and you hand in the certificate with your name, the course, the date and the hours.",
+        "quote": "At least 50% of the course content must relate to one or more of the exam objectives for the certification you’re renewing.",
+        "source": "CompTIA, Earn Continuing Education Units",
+        "address": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/"
+      }
+    }
+  ],
+  "isaca_from_2027": [
+    {
+      "says": "At least 90 of the 120 hours must match the exam content of the certification you renew. The other 30 may be leadership, soft skills, volunteering or mentoring, 10 of them in one year at most.",
+      "quote": "A minimum of 90 CPE hours must be aligned with the ECO of the certification being renewed.",
+      "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+      "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+    },
+    {
+      "says": "The 20 hours of each year must match the exam content too.",
+      "quote": "These activities must be appropriate for the currency or advancement of the profession and map to the respective certification's ECO.",
+      "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+      "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+    },
+    {
+      "says": "A sales talk or product demonstration by a vendor no longer counts. In 2026 up to 10 hours a year of them still did.",
+      "quote": "Vendor sales or marketing demonstration presentations will no longer qualify for CPE.",
+      "source": "ISACA, CPE Policy Changes for 2027",
+      "address": "https://www.isaca.org/credentialing/cpe-2027"
+    }
+  ],
+  "others": [
+    {
+      "name": "GIAC certifications (GSEC, GCIH, GPEN and the rest)",
+      "years": 4,
+      "how": "36 CPE credits over four years, or the exam again.",
+      "quote": "collect 36 credits over four years to keep your certification active",
+      "source": "GIAC, Renewal",
+      "address": "https://www.giac.org/renewal"
+    },
+    {
+      "name": "CEH",
+      "years": 3,
+      "how": "120 ECE credits in three years and US$80 a year.",
+      "quote": "he/she will have to achieve a total of 120 credits (per certification) within a period of three years.",
+      "source": "EC-Council, ECE Policy",
+      "address": "https://cert.eccouncil.org/ece-policy.html"
+    },
+    {
+      "name": "OSCP+",
+      "years": 3,
+      "how": "120 CPE credits in three years with US$145 a year, or a recertification exam in the last six months. 90 days after the date it is gone for good. The OSCP without the plus is not on OffSec's list of certifications that expire.",
+      "quote": "Complete 120 CPE credits during your three-year certification cycle",
+      "source": "OffSec, CPE Program and Annual Maintenance Handbook",
+      "address": "https://help.offsec.com/hc/en-us/articles/35366391096596-OffSec-CPE-Program-and-Annual-Maintenance-Handbook"
+    },
+    {
+      "name": "AWS Certified Security - Specialty",
+      "years": 3,
+      "how": "The newest exam for three more years, or AWS's maintenance activities for one more year, which need a paid Skill Builder subscription.",
+      "quote": "Maintain your certification for 1 more year of validity by completing maintenance activities.",
+      "source": "AWS, Recertification",
+      "address": "https://aws.amazon.com/certification/recertification/"
+    },
+    {
+      "name": "Microsoft SC-200, SC-300, SC-100 and SC-500",
+      "years": 1,
+      "how": "A free online assessment on Microsoft Learn in the six months before the date.",
+      "quote": "Once you pass, your certification will be extended one year from the expiration date.",
+      "source": "Microsoft Learn, Renew your certification",
+      "address": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification"
+    },
+    {
+      "name": "Google Cloud Professional Cloud Security Engineer",
+      "years": 2,
+      "how": "Google's renewal courses or badges in the last year, for one more year, or the exam again.",
+      "quote": "candidates must complete designated courses or skill badges within the last year of the certification's active date",
+      "source": "Google Cloud, Professional Cloud Security Engineer",
+      "address": "https://cloud.google.com/learn/certification/cloud-security-engineer"
+    },
+    {
+      "name": "CKS",
+      "years": 2,
+      "how": "The same exam again before it expires.",
+      "quote": "you can keep your certification valid by retaking and passing the same exam, prior to the expiration date of your certification",
+      "source": "Linux Foundation, Certification policy",
+      "address": "https://training.linuxfoundation.org/certification-policy-change-2024/"
+    },
+    {
+      "name": "Cisco CCNA and CCNP Security",
+      "years": 3,
+      "how": "30 Continuing Education credits for the CCNA, 80 for the CCNP Security, or an exam.",
+      "quote": "To recertify Associate-level certifications: Earn 30 Continuing Education (CE) credits",
+      "source": "Cisco, Recertification",
+      "address": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html"
+    },
+    {
+      "name": "IAPP CIPP, CIPM and CIPT",
+      "years": 2,
+      "how": "20 CPE hours for each in two years, and US$250 that a membership includes.",
+      "quote": "submit evidence of 20 hours of continuing professional education for each certification they hold.",
+      "source": "IAPP, CPE Policy",
+      "address": "https://iapp.org/media/pdf/certification/CPE_Policy_2025.pdf"
+    },
+    {
+      "name": "eJPT and eCPPT",
+      "years": 3,
+      "how": "INE's renewal options, which its page does not spell out.",
+      "quote": "If you pass, your certification credential will be valid for three years from the date it’s issued.",
+      "source": "INE, eJPT",
+      "address": "https://ine.com/security/certifications/ejpt-certification"
+    },
+    {
+      "name": "CCSK",
+      "years": null,
+      "how": "Nothing to renew.",
+      "quote": "No, your CCSK certificate will not expire.",
+      "source": "Cloud Security Alliance, CCSK FAQ",
+      "address": "https://cloudsecurityalliance.org/education/ccsk-faq"
+    },
+    {
+      "name": "PNPT",
+      "years": null,
+      "how": "Nothing to renew.",
+      "quote": "The Practical Network Penetration Tester (PNPT) Certification does NOT expire.",
+      "source": "TCM Security, PNPT",
+      "address": "https://certifications.tcm-sec.com/pnpt/"
+    },
+    {
+      "name": "CRTO",
+      "years": null,
+      "how": "Nothing to renew.",
+      "quote": "Our certifications do not expire.",
+      "source": "Zero-Point Security, FAQ",
+      "address": "https://www.zeropointsecurity.co.uk/faq"
+    }
+  ]
+}
