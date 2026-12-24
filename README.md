@@ -26,6 +26,11 @@ The rules were read at each issuer's own page on December 24, 2026, and every on
 - Hours from ISACA's own webinars and events land in your ISACA account, and count only after you apply them to your certification there.
 - The yearly fee: from your third ISACA certification on it is US$25 for members and US$50 for everybody else.
 
+**If you could not earn the hours**
+
+- **ISACA:** Lost your job, ill, or out of the field for now? ISACA can give your certification Non-Practicing status, counted from 1 January of the year it happened. You keep paying the yearly fee and report no hours. While it lasts you may not use the designation. To be active again within two years you show 20 CPE hours from the past year. After two years it is 120 hours and a year back at work in the field.
+- **ISC2:** Long unemployment, illness in the family, a military deployment or a disaster kept you from it? ISC2 can give you more than those 90 days. You have to ask its Customer Experience team, and it decides case by case.
+
 **If you miss the date**
 
 - **ISACA:** ISACA revokes a certification whose hours or fee are missing. To hold it again you pass the exam and apply once more. ISACA's policy gives no extra weeks after 31 December.
