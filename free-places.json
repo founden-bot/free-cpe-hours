@@ -1,0 +1,211 @@
+{
+  "checked": "2026-12-24",
+  "places": [
+    {
+      "name": "SANS webcasts, live and recorded",
+      "provider": "SANS Institute",
+      "address": "https://www.sans.org/webcasts",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "1 CPE credit for most, up to 4 for the longer ones",
+      "proof": "A certificate in your SANS account, under My Webcasts",
+      "subjects": "Detection, cloud, compliance and AI",
+      "fits_the_rules_of": [
+        "ISACA",
+        "ISC2",
+        "CompTIA"
+      ],
+      "note": "Needs a free SANS account"
+    },
+    {
+      "name": "CloudBytes webinars, live and recorded",
+      "provider": "Cloud Security Alliance",
+      "address": "https://cloudsecurityalliance.org/events/webinars",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "1 credit for a one-hour webinar",
+      "proof": "A certificate of completion with the credits on it",
+      "subjects": "Cloud security and new technology",
+      "fits_the_rules_of": [
+        "ISACA",
+        "ISC2",
+        "CompTIA"
+      ],
+      "note": null
+    },
+    {
+      "name": "SecureWorld Remote Sessions",
+      "provider": "SecureWorld",
+      "address": "https://www.secureworld.io/resources?cat=remote-sessions",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "1 credit hour each, 45 to 60 minutes",
+      "proof": "A certificate of attendance to download once you have watched it",
+      "subjects": "Security practice, risk and compliance",
+      "fits_the_rules_of": [
+        "ISACA",
+        "ISC2",
+        "CompTIA"
+      ],
+      "note": null
+    },
+    {
+      "name": "Free self-study courses of IT CPE Academy",
+      "provider": "IT CPE Academy",
+      "address": "https://www.itcpeacademy.org/courses-catalogue-free",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "The credit is on each course's page",
+      "proof": "A certificate with your name, the title, the date and the CPE credit",
+      "subjects": "IT audit, governance, risk and identity",
+      "fits_the_rules_of": [
+        "ISACA",
+        "ISC2"
+      ],
+      "note": "You pass a test at the end with at least 70%"
+    },
+    {
+      "name": "AttackIQ Academy courses",
+      "provider": "AttackIQ",
+      "address": "https://www.academy.attackiq.com",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "CPE credits for each course you finish",
+      "proof": "A certificate with the credits on it. With your ISC2 number in your profile they go to ISC2 for you, within 10 business days",
+      "subjects": "MITRE ATT&CK, purple teaming and cloud security",
+      "fits_the_rules_of": [
+        "ISACA",
+        "ISC2"
+      ],
+      "note": "You pass the course's exam to get them"
+    },
+    {
+      "name": "Introductory courses on the Risk Management Framework",
+      "provider": "NIST",
+      "address": "https://csrc.nist.gov/projects/risk-management/rmf-courses",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "Four online courses: 3 hours, 1 hour, 1 hour and 45 minutes",
+      "proof": "A certificate of completion to download, on which you fill in your name and the date. NIST issues no CPE credits, so it states no hours",
+      "subjects": "The Risk Management Framework, security controls, assessing them, control baselines",
+      "fits_the_rules_of": [
+        "ISC2"
+      ],
+      "note": null
+    },
+    {
+      "name": "Developing Secure Software (LFD121)",
+      "provider": "Linux Foundation and OpenSSF",
+      "address": "https://training.linuxfoundation.org/training/developing-secure-software-lfd121",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "One course of 16 to 20 hours",
+      "proof": "A free certificate of completion after the final exam",
+      "subjects": "Designing, building and checking secure software",
+      "fits_the_rules_of": [
+        "ISC2"
+      ],
+      "note": null
+    },
+    {
+      "name": "Fortinet's self-paced courses",
+      "provider": "Fortinet Training Institute",
+      "address": "https://www.fortinet.com/training/cybersecurity-professionals",
+      "free_for": "everybody",
+      "start_any_time": true,
+      "hours": "1 credit for each hour of training",
+      "proof": "A certificate after each course that counts",
+      "subjects": "Network security, cloud security and security operations",
+      "fits_the_rules_of": [
+        "ISC2"
+      ],
+      "note": null
+    },
+    {
+      "name": "Advanced Cybersecurity for Industrial Control Systems (ICS300)",
+      "provider": "CISA, the US cybersecurity agency",
+      "address": "https://www.cisa.gov/resources-tools/training/advanced-cybersecurity-industrial-control-systems-ics300",
+      "free_for": "everybody",
+      "start_any_time": false,
+      "hours": "One online course of 12 to 20 hours",
+      "proof": "A certificate and continuing education units, with 80% on the exam",
+      "subjects": "Attacking and defending industrial control systems",
+      "fits_the_rules_of": [
+        "ISC2"
+      ],
+      "note": "Starts on the days in the agency's training calendar"
+    },
+    {
+      "name": "CISA Learning, the US government's free courses",
+      "provider": "CISA, the US cybersecurity agency",
+      "address": "https://niccs.cisa.gov/training/cisa-learning",
+      "free_for": "US residents",
+      "start_any_time": true,
+      "hours": "850 hours of courses, from beginner to advanced, some of them preparing for the CISSP and the CISM",
+      "proof": "A certificate for each course you finish, to download under My Certificates",
+      "subjects": "Cloud security, risk management, malware analysis, ethical hacking",
+      "fits_the_rules_of": [
+        "ISC2",
+        "CompTIA"
+      ],
+      "note": "You sign in with Login.gov, which checks who you are. Check that the hours are on your certificate"
+    },
+    {
+      "name": "Online cybersecurity courses of Texas A&M's extension service (TEEX)",
+      "provider": "TEEX, paid for by the US government",
+      "address": "https://teex.org/program/cybersecurity",
+      "free_for": "US citizens",
+      "start_any_time": true,
+      "hours": "2 to 13 hours a course: Information Security Basics is 13, Network Assurance 6, Cybersecurity Risk Management 5",
+      "proof": "A certificate of completion after the final test",
+      "subjects": "Security basics, networks, risk, forensics and incident handling",
+      "fits_the_rules_of": [
+        "ISC2",
+        "CompTIA"
+      ],
+      "note": "You need a FEMA student number, which is free. Check that the hours are on your certificate"
+    },
+    {
+      "name": "ISACA webinars, live and recorded",
+      "provider": "ISACA",
+      "address": "https://www.isaca.org/training-and-events/online-training/webinars",
+      "free_for": "ISACA members",
+      "start_any_time": true,
+      "hours": "1 CPE hour each",
+      "proof": "ISACA adds the hour to your account, within 7 days",
+      "subjects": "Audit, risk, security and governance",
+      "fits_the_rules_of": [
+        "ISACA"
+      ],
+      "note": "US$75 each for everybody else"
+    },
+    {
+      "name": "ISACA Journal quizzes",
+      "provider": "ISACA",
+      "address": "https://www.isaca.org/membership/become-a-member/member-benefits/free-cpe",
+      "free_for": "ISACA members",
+      "start_any_time": true,
+      "hours": "1 CPE hour for each quiz passed",
+      "proof": "Your pass is on your ISACA account",
+      "subjects": "The articles of the ISACA Journal",
+      "fits_the_rules_of": [
+        "ISACA"
+      ],
+      "note": "Six journals a year count"
+    },
+    {
+      "name": "ISC2 webinars, live and recorded",
+      "provider": "ISC2",
+      "address": "https://www.isc2.org/professional-development/webinars",
+      "free_for": "ISC2 members",
+      "start_any_time": true,
+      "hours": "1 CPE credit each",
+      "proof": "ISC2 adds the credit to your account",
+      "subjects": "All of security, by ISC2's own experts and members",
+      "fits_the_rules_of": [
+        "ISC2"
+      ],
+      "note": null
+    }
+  ]
+}
