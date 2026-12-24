@@ -276,6 +276,20 @@
         "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
         "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
       },
+      "if_the_hours_could_not_be_earned": [
+        {
+          "says": "Lost your job, ill, or out of the field for now? ISACA can give your certification Non-Practicing status, counted from 1 January of the year it happened. You keep paying the yearly fee and report no hours.",
+          "quote": "Non-Practicing status becomes effective on 1 January of the year you became unable to meet your CPE requirements",
+          "source": "ISACA, Certification Status Options",
+          "address": "https://www.isaca.org/credentialing/certification-status-options-active"
+        },
+        {
+          "says": "While it lasts you may not use the designation. To be active again within two years you show 20 CPE hours from the past year. After two years it is 120 hours and a year back at work in the field.",
+          "quote": "Individuals with nonpracticing or retired status cannot use the designation.",
+          "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
+          "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
+        }
+      ],
       "to_do_before_an_hour_counts": {
         "says": "Hours from ISACA's own webinars and events land in your ISACA account, and count only after you apply them to your certification there.",
         "quote": "Before these CPE hours are counted towards your requirements, you must apply them.",
@@ -322,6 +336,14 @@
         "source": "ISC2, Certification Maintenance Handbook",
         "address": "https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/members/MEM-Certification-Maintenance-Handbook-Digital.pdf"
       },
+      "if_the_hours_could_not_be_earned": [
+        {
+          "says": "Long unemployment, illness in the family, a military deployment or a disaster kept you from it? ISC2 can give you more than those 90 days. You have to ask its Customer Experience team, and it decides case by case.",
+          "quote": "who seek extension of the 90-day grace period under this hardship policy must contact ISC2 Customer Experience to apply for consideration and approval.",
+          "source": "ISC2, Member Policies",
+          "address": "https://www.isc2.org/policies-procedures/member-policies"
+        }
+      ],
       "one_hour_for_several": {
         "says": "A Group A credit counts for every ISC2 certification you hold whose domains it fits.",
         "quote": "the Group A CPE credits you submit will automatically be counted toward all your active credentials with a relevant domain",
