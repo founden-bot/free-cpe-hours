@@ -1,0 +1,282 @@
+[
+  {
+    "title": "Planning, evidence and findings in an audit",
+    "about": "How auditors plan on risk, assess internal and information systems controls, judge whether evidence is sufficient and appropriate, build a finding and document the work.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Government Auditing Standards: 2024 Revision",
+      "number": "GAO-24-106786",
+      "date": "February 2024",
+      "by": "U.S. Government Accountability Office",
+      "address": "https://www.gao.gov/products/gao-24-106786",
+      "sections": "Chapter 8, Fieldwork Standards for Performance Audits, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/audit-evidence"
+  },
+  {
+    "title": "How to assess information security risk",
+    "about": "What makes up a security risk, how to choose a way of assessing it, what each level of an organization assesses, and how an assessment is prepared, carried out, shared and kept current.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Guide for Conducting Risk Assessments",
+      "number": "NIST Special Publication 800-30 Revision 1",
+      "date": "September 2012",
+      "by": "National Institute of Standards and Technology",
+      "address": "https://doi.org/10.6028/NIST.SP.800-30r1",
+      "sections": "Chapters 2 and 3, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/risk-assessment"
+  },
+  {
+    "title": "Governing cybersecurity risk with the NIST framework",
+    "about": "The six Functions of the framework, its Profiles and Tiers, how executives, managers and practitioners talk about cyber risk, and every outcome in the Core.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "number": "NIST CSWP 29",
+      "date": "February 2024",
+      "by": "National Institute of Standards and Technology",
+      "address": "https://doi.org/10.6028/NIST.CSWP.29",
+      "sections": "Sections 1 to 5 and Appendices A and B"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/governing-security-risk"
+  },
+  {
+    "title": "Incident response as part of cybersecurity risk management",
+    "about": "How incident response fits into managing cybersecurity risk, who does what, what policies and procedures cover, and what is recommended for preparing, detecting, responding and recovering.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile",
+      "number": "NIST SP 800-61r3",
+      "date": "April 2025",
+      "by": "National Institute of Standards and Technology",
+      "address": "https://doi.org/10.6028/NIST.SP.800-61r3",
+      "sections": "Sections 1 to 3, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/incident-response"
+  },
+  {
+    "title": "Internal control: risk, controls and monitoring",
+    "about": "What internal control can and cannot do, how to assess and respond to risk, how to design control activities and controls over information technology, and how to monitor controls and fix what is weak.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Standards for Internal Control in the Federal Government",
+      "number": "GAO-25-107721",
+      "date": "May 2025",
+      "by": "U.S. Government Accountability Office",
+      "address": "https://www.gao.gov/products/gao-25-107721",
+      "sections": "From the Overview (fundamental concepts, components, evaluation, additional considerations) and Principles 7, 8, 9, 10, 11, 16 and 17: risk, fraud, change, control activities, information technology, monitoring and remediation"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/internal-control"
+  },
+  {
+    "title": "How to manage cybersecurity risk from suppliers",
+    "about": "Why supplier risk is hard to see, who answers for it at each level of an organization, how to build it into buying, training and measurement, and how to assess it and respond to it.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations",
+      "number": "NIST Special Publication 800-161 Revision 1, Update 1",
+      "date": "May 2022, updated November 2024",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-161r1-upd1",
+      "sections": "Sections 1, 1.1 and 1.5.2, chapter 2, sections 3.1 to 3.5, and the Assess and Respond steps of Appendix G, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/supply-chain-risk"
+  },
+  {
+    "title": "Managing security risk across the whole organization",
+    "about": "The organization’s side of security risk: who decides at which level, how risk tolerance and strategy are set, what trust in a partner can rest on, how to choose among accepting, avoiding, mitigating, sharing and transferring a risk, and how to check that the choice works.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Managing Information Security Risk: Organization, Mission, and Information System View",
+      "number": "NIST Special Publication 800-39",
+      "date": "March 2011",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-39",
+      "sections": "Chapters 2 and 3 and Appendices F and G, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/organization-risk"
+  },
+  {
+    "title": "The risk management framework, from preparing to monitoring",
+    "about": "The levels at which risk is managed, what each step of the framework has to produce, how a system’s boundary is drawn, who may accept its risk, and what it takes to keep a system authorized while it changes.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy",
+      "number": "NIST Special Publication 800-37 Revision 2",
+      "date": "December 2018",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-37r2",
+      "sections": "Chapters 1 to 3 and Appendix F, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/risk-framework"
+  },
+  {
+    "title": "Planning for and recovering from system outages",
+    "about": "How continuity, recovery and contingency plans fit together, how a business impact analysis sets recovery priorities, how to choose backups and alternate sites, how to test a plan and keep it current, and how it is activated, carried out and closed.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Contingency Planning Guide for Federal Information Systems",
+      "number": "NIST Special Publication 800-34 Revision 1",
+      "date": "May 2010",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-34r1",
+      "sections": "Sections 2.1 and 2.2 (resilience and the types of plans), 3.1 to 3.6 (the planning process) and 4.2 to 4.4 (activation, recovery and reconstitution), in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/contingency-planning"
+  },
+  {
+    "title": "How to monitor information security continuously",
+    "about": "How an organization watches its security all the time: who looks at what, how the strategy is set, which metrics are chosen and how often they are read, and how findings are analyzed, acted on and used to improve the program.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations",
+      "number": "NIST Special Publication 800-137",
+      "date": "September 2011",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-137",
+      "sections": "The introduction, sections 2.1 to 2.4 (the fundamentals) and 3.1 to 3.6 (the process), in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/continuous-monitoring"
+  },
+  {
+    "title": "How to run a security awareness and training program",
+    "about": "The roles and duties behind a security and privacy learning program, its strategy, policy and priorities, how to find out who needs which training, how to design and test it, and how to measure whether it works and improve it.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Building a Cybersecurity and Privacy Learning Program",
+      "number": "NIST Special Publication 800-50 Revision 1",
+      "date": "September 2024",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-50r1",
+      "sections": "Sections 1 to 6, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/learning-program"
+  },
+  {
+    "title": "How to plan and carry out security testing",
+    "about": "How to choose between examining, interviewing and testing, what each technique can and cannot show, how to plan an assessment and its rules of engagement, and how to protect its data and turn its findings into fixes.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Technical Guide to Information Security Testing and Assessment",
+      "number": "NIST Special Publication 800-115",
+      "date": "September 2008",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-115",
+      "sections": "Sections 2 to 8, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/security-testing"
+  },
+  {
+    "title": "How to plan patching across an organization",
+    "about": "How patching fits into managing risk, what else can be done about a vulnerability, how a patch is prepared, deployed and watched, and how to plan ahead with inventories, maintenance groups, useful metrics and the right questions to vendors.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Guide to Enterprise Patch Management Planning: Preventive Maintenance for Technology",
+      "number": "NIST Special Publication 800-40 Revision 4",
+      "date": "April 2022",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-40r4",
+      "sections": "Executive Summary and Sections 1.1, 2 and 3, nearly complete"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/patch-management"
+  },
+  {
+    "title": "Planning and running a zero trust architecture",
+    "about": "What zero trust asks for, how access to each resource is decided, which threats remain, and how an organization moves to it one process at a time.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Zero Trust Architecture",
+      "number": "NIST Special Publication 800-207",
+      "date": "August 2020",
+      "by": "National Institute of Standards and Technology",
+      "address": "https://doi.org/10.6028/NIST.SP.800-207",
+      "sections": "Sections 2, 3, 5 and 7, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/zero-trust"
+  },
+  {
+    "title": "Digital identity and how to manage its risk",
+    "about": "Who does what in digital identity, how proofing, authentication and federation differ, how assurance levels are chosen and tailored, and what is required for evaluation, redress and the use of AI.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Digital Identity Guidelines",
+      "number": "NIST Special Publication 800-63-4",
+      "date": "July 2025",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-63-4",
+      "sections": "Sections 1, 1.2 and 1.4 (introduction, terms), 2.1 to 2.4 (the digital identity model) and 3 to 3.8 (digital identity risk management), in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/digital-identity"
+  },
+  {
+    "title": "How to destroy data on media for good",
+    "about": "The methods of clearing, purging and destroying data on media, the limits of erasing encryption keys, the choice of a method by how sensitive the data is, and the program, checks, records and roles behind it.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Guidelines for Media Sanitization",
+      "number": "NIST Special Publication 800-88 Revision 2",
+      "date": "September 2025",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-88r2",
+      "sections": "Executive Summary and Sections 1.1, 2 to 2.4, 3 to 3.2.5 and 4 to 4.7.8, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/media-sanitization"
+  },
+  {
+    "title": "How to manage the risks of AI systems",
+    "about": "Why the risks of AI systems are hard to measure, how to set tolerance and priorities, what makes a system trustworthy, and what the functions Govern, Map, Measure and Manage ask of an organization.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "number": "NIST AI 100-1",
+      "date": "January 2023",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.AI.100-1",
+      "sections": "Executive Summary, Sections 1 to 3 (risk, audience and trustworthiness), Section 5 (the four functions) and Appendices A to C, in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/ai-risk"
+  },
+  {
+    "title": "How to measure information security",
+    "about": "What separates measuring from assessing in words, what makes a measure worth having, how to keep its data sound, which kinds of measures there are, and how to choose and rank them.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Measurement Guide for Information Security: Volume 1 – Identifying and Selecting Measures",
+      "number": "NIST Special Publication 800-55 Volume 1",
+      "date": "December 2024",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-55v1",
+      "sections": "Sections 1 and 1.4 (the terms), 2 (fundamentals), 3 (measurement considerations) and 4 (selecting and prioritizing measures), and Appendix C (modeling impact and likelihood), in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/measuring-security"
+  },
+  {
+    "title": "Security and privacy in the public cloud",
+    "about": "What a move to a public cloud changes: who is responsible, compliance and data location, ownership and trust, isolation and data protection, outages and incidents, and what to settle before, during and at the end of the contract.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Guidelines on Security and Privacy in Public Cloud Computing",
+      "number": "NIST Special Publication 800-144",
+      "date": "December 2011",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-144",
+      "sections": "Sections 2.2 to 3.3 (the background and public cloud services), 4.1 to 4.9 (the key issues) and 5 to 5.4 (outsourcing), in part"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/public-cloud"
+  },
+  {
+    "title": "Secure practices for any software development life cycle",
+    "about": "Why secure practices have to be added to any development life cycle, and the practices, tasks and examples for preparing the organization, protecting the software, producing well-secured software and responding to vulnerabilities.",
+    "cpe_hours": 1.5,
+    "document": {
+      "name": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities",
+      "number": "NIST SP 800-218",
+      "date": "February 2022",
+      "by": "National Institute of Standards and Technology (NIST)",
+      "address": "https://doi.org/10.6028/NIST.SP.800-218",
+      "sections": "Executive Summary, Section 1 and Section 2 in extracts, and the practices, tasks and implementation examples of Table 1, without their codes and references"
+    },
+    "address": "https://cyberjobs.cc/free-cpe-hours/secure-software"
+  }
+]
