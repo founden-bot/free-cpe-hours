@@ -278,7 +278,7 @@
       },
       "if_the_hours_could_not_be_earned": [
         {
-          "says": "Lost your job, ill, or out of the field for now? ISACA can give your certification Non-Practicing status, counted from 1 January of the year it happened. You keep paying the yearly fee and report no hours.",
+          "says": "Lost your job, disabled for a time, or out of the field for now? ISACA can give your certification Non-Practicing status, counted from 1 January of the year it happened. You keep paying the yearly fee and do not have to report hours, though ISACA's policy wants you to go on earning them.",
           "quote": "Non-Practicing status becomes effective on 1 January of the year you became unable to meet your CPE requirements",
           "source": "ISACA, Certification Status Options",
           "address": "https://www.isaca.org/credentialing/certification-status-options-active"
@@ -338,7 +338,7 @@
       },
       "if_the_hours_could_not_be_earned": [
         {
-          "says": "Long unemployment, illness in the family, a military deployment or a disaster kept you from it? ISC2 can give you more than those 90 days. You have to ask its Customer Experience team, and it decides case by case.",
+          "says": "Long unemployment, illness in the family, a military deployment or a disaster kept you from it? ISC2 gives everybody 90 days after the cycle ends, and can give you longer. You have to ask its Customer Experience team, and it decides case by case.",
           "quote": "who seek extension of the 90-day grace period under this hardship policy must contact ISC2 Customer Experience to apply for consideration and approval.",
           "source": "ISC2, Member Policies",
           "address": "https://www.isc2.org/policies-procedures/member-policies"
