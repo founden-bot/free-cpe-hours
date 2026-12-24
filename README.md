@@ -28,8 +28,8 @@ The rules were read at each issuer's own page on December 24, 2026, and every on
 
 **If you could not earn the hours**
 
-- **ISACA:** Lost your job, ill, or out of the field for now? ISACA can give your certification Non-Practicing status, counted from 1 January of the year it happened. You keep paying the yearly fee and report no hours. While it lasts you may not use the designation. To be active again within two years you show 20 CPE hours from the past year. After two years it is 120 hours and a year back at work in the field.
-- **ISC2:** Long unemployment, illness in the family, a military deployment or a disaster kept you from it? ISC2 can give you more than those 90 days. You have to ask its Customer Experience team, and it decides case by case.
+- **ISACA:** Lost your job, disabled for a time, or out of the field for now? ISACA can give your certification Non-Practicing status, counted from 1 January of the year it happened. You keep paying the yearly fee and do not have to report hours, though ISACA's policy wants you to go on earning them. While it lasts you may not use the designation. To be active again within two years you show 20 CPE hours from the past year. After two years it is 120 hours and a year back at work in the field.
+- **ISC2:** Long unemployment, illness in the family, a military deployment or a disaster kept you from it? ISC2 gives everybody 90 days after the cycle ends, and can give you longer. You have to ask its Customer Experience team, and it decides case by case.
 
 **If you miss the date**
 
