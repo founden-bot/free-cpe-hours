@@ -276,6 +276,18 @@
         "source": "ISACA, Continuing Professional Education Policy, effective January 1, 2027",
         "address": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/general/cpe_policy.pdf"
       },
+      "to_do_before_an_hour_counts": {
+        "says": "Hours from ISACA's own webinars and events land in your ISACA account, and count only after you apply them to your certification there.",
+        "quote": "Before these CPE hours are counted towards your requirements, you must apply them.",
+        "source": "ISACA, Maintain CISA Certification",
+        "address": "https://www.isaca.org/credentialing/cisa/maintain-cisa-certification"
+      },
+      "fee_of_a_further_certification": {
+        "says": "From your third ISACA certification on it is US$25 for members and US$50 for everybody else.",
+        "quote": "certification is reduced to US$25 for ISACA members and US$50 for non-members",
+        "source": "ISACA, Maintain CISA Certification",
+        "address": "https://www.isaca.org/credentialing/cisa/maintain-cisa-certification"
+      },
       "one_hour_for_several": {
         "says": "The same hour can count for more than one ISACA certification when it fits the content of each.",
         "quote": "The use of these hours for meeting the CPE requirements for multiple ISACA certifications is permissible",
