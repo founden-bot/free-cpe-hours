@@ -21,6 +21,11 @@ The rules were read at each issuer's own page on December 24, 2026, and every on
 | [CompTIA SecurityX (CASP+)](https://cyberjobs.cc/cybersecurity-certification-renewal/casp?utm_source=github&utm_medium=repo&utm_campaign=free-cpe-hours) | 75 in three years | All of them, at least half of each course | US$150 for the three years, only when you renew with CEUs. A newer version of the exam and a higher CompTIA certification have no fee on top. |
 | [CompTIA Network+](https://cyberjobs.cc/cybersecurity-certification-renewal/network-plus?utm_source=github&utm_medium=repo&utm_campaign=free-cpe-hours) | 30 in three years | All of them, at least half of each course | US$150 for the three years, only when you renew with CEUs. CompTIA's own renewal course, a newer version of the exam and a higher CompTIA certification have no fee on top. |
 
+**Two things ISACA holders miss**
+
+- Hours from ISACA's own webinars and events land in your ISACA account, and count only after you apply them to your certification there.
+- The yearly fee: from your third ISACA certification on it is US$25 for members and US$50 for everybody else.
+
 **If you miss the date**
 
 - **ISACA:** ISACA revokes a certification whose hours or fee are missing. To hold it again you pass the exam and apply once more. ISACA's policy gives no extra weeks after 31 December.
@@ -53,7 +58,7 @@ See what you still owe, by which day, and get an email before it: https://cyberj
 | [Advanced Cybersecurity for Industrial Control Systems (ICS300)](https://www.cisa.gov/resources-tools/training/advanced-cybersecurity-industrial-control-systems-ics300) | One online course of 12 to 20 hours | A certificate and continuing education units, with 80% on the exam | ISC2 | Everybody |
 | [CISA Learning, the US government's free courses](https://niccs.cisa.gov/training/cisa-learning) | 850 hours of courses, from beginner to advanced, some of them preparing for the CISSP and the CISM | A certificate for each course you finish, to download under My Certificates | ISC2, CompTIA | US residents |
 | [Online cybersecurity courses of Texas A&M's extension service (TEEX)](https://teex.org/program/cybersecurity) | 2 to 13 hours a course: Information Security Basics is 13, Network Assurance 6, Cybersecurity Risk Management 5 | A certificate of completion after the final test | ISC2, CompTIA | US citizens |
-| [ISACA webinars, live and recorded](https://www.isaca.org/training-and-events/online-training/webinars) | 1 CPE hour each | ISACA adds the hour to your account, within 7 days | ISACA | ISACA members |
+| [ISACA webinars, live and recorded](https://www.isaca.org/training-and-events/online-training/webinars) | 1 CPE hour each | ISACA adds the hour to your account within 7 days. It counts once you apply it to your certification there | ISACA | ISACA members |
 | [ISACA Journal quizzes](https://www.isaca.org/membership/become-a-member/member-benefits/free-cpe) | 1 CPE hour for each quiz passed | Your pass is on your ISACA account | ISACA | ISACA members |
 | [ISC2 webinars, live and recorded](https://www.isc2.org/professional-development/webinars) | 1 CPE credit each | ISC2 adds the credit to your account | ISC2 | ISC2 members |
 
